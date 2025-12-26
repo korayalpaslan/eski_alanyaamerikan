@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://aisalanya.com",
+      "destination": "https://www.aisalanya.com",
       "permanent": true,
       "has": [
         {
